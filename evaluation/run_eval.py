@@ -16,7 +16,7 @@ End-to-end flow
 
 Usage
 -----
-    python run_gpqa_diamond_eval.py --config path/to/experiment.yaml
+    python run_eval.py --config path/to/config.yaml
 
 Concurrency
 -----------

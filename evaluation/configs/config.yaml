@@ -25,7 +25,7 @@ max_concurrency: 1
 # dataset_path: "submission_evaluation/sample_evaluation/datasets/gpqa_diamond/"
 dataset_path: "path/to/gpqa_diamond"
 
-# Cap the number of examples evaluated; set to null to use the full split.
+# Cap the number of example to 1 for smoke test.
 limit: 1
 
 # Instruction prepended to every problem (see build_math_prompt). 
