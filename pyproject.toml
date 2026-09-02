@@ -1,0 +1,32 @@
+[project]
+name = "efficient-ai-cs6013"
+version = "0.1.0"
+requires-python = ">=3.12"
+
+dependencies = [
+    "accelerate==1.14.0",
+    "datasets==5.0.1",
+    "gptqmodel==7.3.2",
+    "huggingface-hub==1.29.0",
+    "numpy==2.2.6",
+    "openai==3.0.0",
+    "optimum==2.3.0",
+    "pandas==3.0.5",
+    "peft==0.18.0",
+    "pillow==12.3.0",
+    "pyarrow==25.0.1",
+    "pydantic==2.13.5",
+    "pyyaml==6.0.3",
+    "requests==2.34.2",
+    "scikit-learn==1.9.0",
+    "scipy==1.18.1",
+    "sympy==1.14.0",
+    "tiktoken==0.13.0",
+    "tokenizers==0.23.1",
+    "torch==2.12.1",
+    "torchaudio==2.11.0",
+    "torchvision==0.27.1",
+    "torchcodec==0.15.0",
+    "tqdm==4.70.0",
+    "transformers==5.16.1",
+]

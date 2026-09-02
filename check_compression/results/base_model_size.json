@@ -1,0 +1,6 @@
+{
+  "base_checkpoint": "path/to/base/checkpoint",
+  "base_bytes": 9319737856,
+  "base_gib": 8.67968225479126,
+  "base_parameters": 4000000000
+}

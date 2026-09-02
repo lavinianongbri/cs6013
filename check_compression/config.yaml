@@ -1,0 +1,14 @@
+base:
+  size_file: results/base_model_size.json
+
+checkpoint:
+  supported_extensions:
+    - .safetensors
+    - .ptz
+    - .pt
+    - .pth
+    - .bin
+
+vision:
+  prefixes:
+    - vision_encoder.
