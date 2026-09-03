@@ -6,24 +6,7 @@ This directory contains scripts for checking the compression rate of submitted m
 
 ### 1. Check Compression
 
-`check_compression.py` measures the size of a submitted compressed model and compares it with the original/base model to determine the **actual compression rate**.
-
-It can be used to:
-
-- Measure the stored size of a model/checkpoint.
-- Calculate the actual compression percentage.
-- Compare the compressed model against the base model.
-- Assign the result to the appropriate compression-rate slab.
-- Save compression measurements and results in JSON format.
-
-### Usage
-
-```bash
-python check_compression.py \
-    --student /path/to/student_03.ptz \
-    --output-dir results
-
-```
+Will update soon.
 
 ### 2. Evaluation
 
