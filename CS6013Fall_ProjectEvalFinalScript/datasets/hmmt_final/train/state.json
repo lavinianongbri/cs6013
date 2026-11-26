@@ -4,14 +4,8 @@
       "filename": "data-00000-of-00001.arrow"
     }
   ],
-  "_fingerprint": "32d479c24ed9a68f",
-  "_format_columns": [
-    "problem_idx",
-    "problem",
-    "answer",
-    "year",
-    "id"
-  ],
+  "_fingerprint": "974bc7a38c091c60",
+  "_format_columns": null,
   "_format_kwargs": {},
   "_format_type": null,
   "_output_all_columns": false,
